@@ -1,5 +1,5 @@
-1. Before a release
+1. Preparation
 
 2. Release
 
-3. After a release
+3. Validation
