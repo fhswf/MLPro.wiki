@@ -2,6 +2,7 @@ The **MLPro Extension Hub (MEH)** is a part of the online documentation introduc
 
 The MEH consists of the following components:
 - [Section "Extension Hub" of the online documentation](https://mlpro.readthedocs.io/en/latest/content/04_extensions/main.html)
+- Folder [./extensions](https://github.com/fhswf/MLPro/tree/main/extensions) 
 - [Workflow "Update Extension Hub"](https://github.com/fhswf/MLPro/actions/workflows/extension_hub.yml)
 - Whitelist
 - Blacklist
