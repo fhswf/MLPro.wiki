@@ -16,6 +16,11 @@ The **MLPro Extension Hub (MEH)** is a part of the online documentation introduc
 3. Update and close the related issue
 
 
+### How to blacklist a new extension
+1. Add a new line with the full technical name of the repository to the [Blacklist](https://github.com/fhswf/MLPro/blob/main/extensions/blacklist)
+2. Justify the decision in the related related issue and close it
+
+
 ### Reasons for blacklisting an extension
 "Spam repositories" (e.g. auto-generated mass repositories) with nonsensical content are to be blacklisted. Furthermore, an extension is blacklisted that does not meet the minimum requirements or is met with justified rejection in the community. The authors of such an extension should be informed about the reasons for the blacklisting.
 
