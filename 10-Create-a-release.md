@@ -22,4 +22,5 @@ Creation of a new release requires the following steps:
 * Check [Online Documentation](https://mlpro.readthedocs.io/)
 * Check [MLPro in PyPI](https://pypi.org/project/mlpro/)
 * Check [MLPro in Anaconda](https://anaconda.org/mlpro/mlpro/)
+* Update all open branches from main
 * Inform all developers about the new release
