@@ -5,6 +5,7 @@ Creation of a new release requires the following steps:
 * Rename label 'next release' to 'vX.Y.Z'
 * Create new label 'next release'
 * Relabel all open issues with label 'vX.Y.Z' to 'next label'
+* Check issues labelled with 'vX.Y.Z' for plausibility
   
 ### 2 Main Steps
 * Update version in file ./setup.py
@@ -13,9 +14,12 @@ Creation of a new release requires the following steps:
 * Update version in file ./doc/rtd/conf.py
 * Create a new release and related tag 'vX.Y.Z'
 * Auto-generate and complete the release notes
-* Release
+* Do the release
 * Check repository actions 
+* Activate the new release in ReadTheDocs (as user mlpro-admin)
 
 ### 3 Postprocessing
-* 
+* Check [Online Documentation](https://mlpro.readthedocs.io/)
+* Check [MLPro in PyPI](https://pypi.org/project/mlpro/)
+* Check [MLPro in Anaconda](https://anaconda.org/mlpro/mlpro/)
 * Inform all developers about the new release
