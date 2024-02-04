@@ -1,7 +1,7 @@
 Creation of a new release requires the following steps:
 
 ### 1 Preparation
-* Create a new [GitHub Issue](https://github.com/fhswf/MLPro/issues/new?assignees=detlefarend&labels=admin&projects=&template=release-checklist.md&title=Release+vX.Y.Z) for the releasing
+* Create a new [GitHub Issue](https://github.com/fhswf/MLPro/issues/new?assignees=detlefarend&labels=admin&projects=&template=release-checklist.md&title=Release+vX.Y.Z) for the releasing and tick off all steps
 * Inform all developers to stop merging code to main
 * Rename label 'next release' to 'vX.Y.Z'
 * Create new label 'next release'
