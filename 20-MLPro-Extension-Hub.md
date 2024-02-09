@@ -26,7 +26,7 @@ The **MLPro Extension Hub (MEH)** is a part of the online documentation introduc
 
 
 ### 4 Step-by-step process of creating a new MLPro extension for the MLPro team
-This documentation outlines a comprehensive step-by-step guide for creating a new MLPro extension to augment the functionalities of the MLPro platform.
+This documentation outlines a comprehensive step-by-step guide for creating a new MLPro extension to augment the functionalities of the MLPro library.
 
 
 
