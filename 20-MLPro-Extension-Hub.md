@@ -25,6 +25,9 @@ The **MLPro Extension Hub (MEH)** is a part of the online documentation introduc
 "Spam repositories" (e.g. auto-generated mass repositories) with nonsensical content are to be blacklisted. Furthermore, an extension is blacklisted that does not meet the minimum requirements or is met with justified rejection in the community. The authors of such an extension should be informed about the reasons for the blacklisting.
 
 
+### 4 Step-by-step process of creating a new MLPro extension for the MLPro team
+This documentation outlines a comprehensive step-by-step guide for creating a new MLPro extension to augment the functionalities of the MLPro platform.
+
 
 
 
